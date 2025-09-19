@@ -1,0 +1,28 @@
+body {
+    font-family: Verdana, sans-serif;
+    background-color: palevioletred;
+}
+
+article,
+footer {
+    background-color: aqua;
+}
+
+article {
+    padding: 0 30px 10px 40px;
+}
+
+section {
+    display: flex;
+    gap: 8px;
+}
+
+
+a {
+    text-decoration: none;
+    color: palevioletred;
+}
+
+a:hover {
+    text-decoration: underline;
+}
